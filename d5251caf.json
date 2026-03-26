@@ -1,0 +1,11 @@
+{
+  "total_nfts": 10000,
+  "categories": 100,
+  "rarity": {
+    "Comum": 2036,
+    "Raro": 1996,
+    "\u00c9pico": 1994,
+    "Lend\u00e1rio": 1971,
+    "M\u00edtico": 2003
+  }
+}
